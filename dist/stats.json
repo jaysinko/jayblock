@@ -1,12 +1,12 @@
 {
   "allowlisted": 485,
-  "build_time_seconds": 14.855,
-  "duplicates_removed": 44349,
+  "build_time_seconds": 10.878,
+  "duplicates_removed": 44335,
   "errors": [],
-  "file_size_bytes": 9064955,
-  "final_domains": 483830,
-  "fingerprint": "3ec4d9332b124a2bdf9cdc23d8d7092b4f4956e37521115066fa7411b9402f23",
-  "generated_at": "2026-12-22T14:57:50Z",
+  "file_size_bytes": 8991571,
+  "final_domains": 479711,
+  "fingerprint": "7d431663ce318345dc4eb4c597bd61c1e5810da672370f10aa7807c6b69f054e",
+  "generated_at": "2026-12-23T14:51:35Z",
   "profile": "aggressive",
   "profiles": {
     "aggressive": {
@@ -27,38 +27,38 @@
         "youtube.com": 3
       },
       "allowlisted": 485,
-      "build_time_seconds": 14.855,
+      "build_time_seconds": 10.878,
       "collapse_redundant_subdomains": true,
-      "duplicates_removed": 44349,
-      "file_size_bytes": 9064955,
-      "final_domains": 483830,
-      "fingerprint": "3ec4d9332b124a2bdf9cdc23d8d7092b4f4956e37521115066fa7411b9402f23",
+      "duplicates_removed": 44335,
+      "file_size_bytes": 8991571,
+      "final_domains": 479711,
+      "fingerprint": "7d431663ce318345dc4eb4c597bd61c1e5810da672370f10aa7807c6b69f054e",
       "invalid_rejected": {
         "public-suffix": 124
       },
       "profile": "aggressive",
-      "redundant_domains_removed": 9526,
+      "redundant_domains_removed": 9519,
       "sources": [
         {
-          "accepted": 239423,
+          "accepted": 239543,
           "allow_rules": 0,
-          "extracted": 239478,
+          "extracted": 239598,
           "id": "hagezi-pro",
           "name": "HaGeZi Multi PRO",
           "parse_skipped": 0
         },
         {
-          "accepted": 288925,
+          "accepted": 284674,
           "allow_rules": 0,
-          "extracted": 288994,
+          "extracted": 284743,
           "id": "hagezi-tif-medium",
           "name": "HaGeZi Threat Intelligence Feeds Medium",
           "parse_skipped": 0
         },
         {
-          "accepted": 9690,
+          "accepted": 9681,
           "allow_rules": 0,
-          "extracted": 9690,
+          "extracted": 9681,
           "id": "hagezi-fake",
           "name": "HaGeZi Fake",
           "parse_skipped": 0
@@ -72,13 +72,13 @@
           "parse_skipped": 0
         }
       ],
-      "upstream_entries": 538314,
-      "valid_domains": 493841
+      "upstream_entries": 534174,
+      "valid_domains": 489715
     },
     "balanced": {
       "allowlist_hits": {
         "datadoghq.com": 6,
-        "firebaseapp.com": 432,
+        "firebaseapp.com": 431,
         "firebaseio.com": 3,
         "githubassets.com": 1,
         "githubusercontent.com": 2,
@@ -89,31 +89,31 @@
         "nr-data.net": 30,
         "youtube.com": 3
       },
-      "allowlisted": 519,
-      "build_time_seconds": 8.936,
+      "allowlisted": 518,
+      "build_time_seconds": 6.708,
       "collapse_redundant_subdomains": true,
-      "duplicates_removed": 26668,
-      "file_size_bytes": 5685675,
-      "final_domains": 292411,
-      "fingerprint": "6119ec2fd9a979fef02672b240423d3a375e45685ac4c3cc5fd276a369c19ad0",
+      "duplicates_removed": 26641,
+      "file_size_bytes": 5684900,
+      "final_domains": 292333,
+      "fingerprint": "5100d862b09db6e9b199e6f5383ae2757d763405ce35685833c03136f3065714",
       "invalid_rejected": {
         "public-suffix": 76
       },
       "profile": "balanced",
-      "redundant_domains_removed": 2842,
+      "redundant_domains_removed": 2837,
       "sources": [
         {
-          "accepted": 197009,
+          "accepted": 196999,
           "allow_rules": 0,
-          "extracted": 197017,
+          "extracted": 197007,
           "id": "hagezi-normal",
           "name": "HaGeZi Multi NORMAL",
           "parse_skipped": 0
         },
         {
-          "accepted": 125279,
+          "accepted": 125178,
           "allow_rules": 0,
-          "extracted": 125347,
+          "extracted": 125246,
           "id": "hagezi-tif-mini",
           "name": "HaGeZi Threat Intelligence Feeds Mini",
           "parse_skipped": 0
@@ -127,8 +127,8 @@
           "parse_skipped": 0
         }
       ],
-      "upstream_entries": 322516,
-      "valid_domains": 295772
+      "upstream_entries": 322405,
+      "valid_domains": 295688
     },
     "nuclear": {
       "allowlist_hits": {
@@ -136,9 +136,9 @@
         "datadoghq.com": 10,
         "docker.com": 2,
         "firebaseapp.com": 439,
-        "firebaseio.com": 23,
+        "firebaseio.com": 12,
         "githubassets.com": 1,
-        "githubusercontent.com": 3,
+        "githubusercontent.com": 2,
         "grafana.com": 1,
         "grafana.net": 21,
         "honeycomb.io": 3,
@@ -148,47 +148,47 @@
         "stripe.com": 1,
         "youtube.com": 3
       },
-      "allowlisted": 511,
-      "build_time_seconds": 17.166,
+      "allowlisted": 499,
+      "build_time_seconds": 12.498,
       "collapse_redundant_subdomains": true,
-      "duplicates_removed": 117405,
-      "file_size_bytes": 9682889,
-      "final_domains": 516404,
-      "fingerprint": "97cd97ca4a664e024564a4698f54457399622734be7521871beb7db8356f79e0",
+      "duplicates_removed": 117541,
+      "file_size_bytes": 9608705,
+      "final_domains": 512290,
+      "fingerprint": "e9c0dbc1d431416ff8d7dd6e21ea0daa430a31a4707659a8cb2c096055d20e2f",
       "invalid_rejected": {
         "public-suffix": 130
       },
       "profile": "nuclear",
-      "redundant_domains_removed": 3320,
+      "redundant_domains_removed": 3314,
       "sources": [
         {
-          "accepted": 266558,
+          "accepted": 266669,
           "allow_rules": 0,
-          "extracted": 266618,
+          "extracted": 266729,
           "id": "hagezi-proplus",
           "name": "HaGeZi Multi PRO++",
           "parse_skipped": 0
         },
         {
-          "accepted": 288925,
+          "accepted": 284674,
           "allow_rules": 0,
-          "extracted": 288994,
+          "extracted": 284743,
           "id": "hagezi-tif-medium",
           "name": "HaGeZi Threat Intelligence Feeds Medium",
           "parse_skipped": 0
         },
         {
-          "accepted": 9690,
+          "accepted": 9681,
           "allow_rules": 0,
-          "extracted": 9690,
+          "extracted": 9681,
           "id": "hagezi-fake",
           "name": "HaGeZi Fake",
           "parse_skipped": 0
         },
         {
-          "accepted": 72315,
+          "accepted": 72468,
           "allow_rules": 0,
-          "extracted": 72316,
+          "extracted": 72469,
           "id": "hagezi-popupads",
           "name": "HaGeZi Pop-Up Ads",
           "parse_skipped": 0
@@ -202,11 +202,11 @@
           "parse_skipped": 0
         }
       ],
-      "upstream_entries": 637770,
-      "valid_domains": 520235
+      "upstream_entries": 633774,
+      "valid_domains": 516103
     }
   },
-  "redundant_domains_removed": 9526,
-  "upstream_entries": 538314,
-  "valid_domains": 493841
+  "redundant_domains_removed": 9519,
+  "upstream_entries": 534174,
+  "valid_domains": 489715
 }
