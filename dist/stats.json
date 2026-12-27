@@ -1,12 +1,12 @@
 {
   "allowlisted": 483,
-  "build_time_seconds": 14.217,
-  "duplicates_removed": 45277,
+  "build_time_seconds": 10.606,
+  "duplicates_removed": 46529,
   "errors": [],
-  "file_size_bytes": 8618529,
-  "final_domains": 457714,
-  "fingerprint": "d08506b6d2bd6af5a71b3333e62bd9d20447c745bc839f3b65b2487fc9b483bb",
-  "generated_at": "2026-12-26T14:08:08Z",
+  "file_size_bytes": 8620877,
+  "final_domains": 457676,
+  "fingerprint": "d4244e77149975e10705a18b1a1bbc4122d8453b4025b3a13747c6551ae10f91",
+  "generated_at": "2026-12-27T14:29:40Z",
   "profile": "aggressive",
   "profiles": {
     "aggressive": {
@@ -27,38 +27,38 @@
         "youtube.com": 3
       },
       "allowlisted": 483,
-      "build_time_seconds": 14.217,
+      "build_time_seconds": 10.606,
       "collapse_redundant_subdomains": true,
-      "duplicates_removed": 45277,
-      "file_size_bytes": 8618529,
-      "final_domains": 457714,
-      "fingerprint": "d08506b6d2bd6af5a71b3333e62bd9d20447c745bc839f3b65b2487fc9b483bb",
+      "duplicates_removed": 46529,
+      "file_size_bytes": 8620877,
+      "final_domains": 457676,
+      "fingerprint": "d4244e77149975e10705a18b1a1bbc4122d8453b4025b3a13747c6551ae10f91",
       "invalid_rejected": {
         "public-suffix": 124
       },
       "profile": "aggressive",
-      "redundant_domains_removed": 9517,
+      "redundant_domains_removed": 9516,
       "sources": [
         {
-          "accepted": 241385,
+          "accepted": 239288,
           "allow_rules": 0,
-          "extracted": 241440,
+          "extracted": 239343,
           "id": "hagezi-pro",
           "name": "HaGeZi Multi PRO",
           "parse_skipped": 0
         },
         {
-          "accepted": 261784,
+          "accepted": 265089,
           "allow_rules": 0,
-          "extracted": 261853,
+          "extracted": 265158,
           "id": "hagezi-tif-medium",
           "name": "HaGeZi Threat Intelligence Feeds Medium",
           "parse_skipped": 0
         },
         {
-          "accepted": 9670,
+          "accepted": 9675,
           "allow_rules": 0,
-          "extracted": 9670,
+          "extracted": 9675,
           "id": "hagezi-fake",
           "name": "HaGeZi Fake",
           "parse_skipped": 0
@@ -72,8 +72,8 @@
           "parse_skipped": 0
         }
       ],
-      "upstream_entries": 513115,
-      "valid_domains": 467714
+      "upstream_entries": 514328,
+      "valid_domains": 467675
     },
     "balanced": {
       "allowlist_hits": {
@@ -90,30 +90,30 @@
         "youtube.com": 3
       },
       "allowlisted": 517,
-      "build_time_seconds": 9.026,
+      "build_time_seconds": 6.743,
       "collapse_redundant_subdomains": true,
-      "duplicates_removed": 27266,
-      "file_size_bytes": 5702102,
-      "final_domains": 293265,
-      "fingerprint": "50b4a6c8b9ef4a167ff75961d678f0e01762d2493b3eb7aff8210d9f9a31ab94",
+      "duplicates_removed": 27450,
+      "file_size_bytes": 5754910,
+      "final_domains": 295966,
+      "fingerprint": "6d42adcd221d54008bafeb7824e165254308cd99322000ee5a1b0cd7c6dab63c",
       "invalid_rejected": {
         "public-suffix": 75
       },
       "profile": "balanced",
-      "redundant_domains_removed": 2870,
+      "redundant_domains_removed": 2868,
       "sources": [
         {
-          "accepted": 199050,
+          "accepted": 195895,
           "allow_rules": 0,
-          "extracted": 199057,
+          "extracted": 195902,
           "id": "hagezi-normal",
           "name": "HaGeZi Multi NORMAL",
           "parse_skipped": 0
         },
         {
-          "accepted": 124716,
+          "accepted": 130754,
           "allow_rules": 0,
-          "extracted": 124784,
+          "extracted": 130822,
           "id": "hagezi-tif-mini",
           "name": "HaGeZi Threat Intelligence Feeds Mini",
           "parse_skipped": 0
@@ -127,8 +127,8 @@
           "parse_skipped": 0
         }
       ],
-      "upstream_entries": 323993,
-      "valid_domains": 296652
+      "upstream_entries": 326876,
+      "valid_domains": 299351
     },
     "nuclear": {
       "allowlist_hits": {
@@ -145,50 +145,50 @@
         "newrelic.com": 1,
         "nr-data.net": 1,
         "sentry.io": 1,
-        "stripe.com": 1,
+        "stripe.com": 2,
         "youtube.com": 3
       },
-      "allowlisted": 498,
-      "build_time_seconds": 16.638,
+      "allowlisted": 499,
+      "build_time_seconds": 12.559,
       "collapse_redundant_subdomains": true,
-      "duplicates_removed": 119129,
-      "file_size_bytes": 9423586,
-      "final_domains": 498937,
-      "fingerprint": "15287224af682bc4227aa3c534bdd41d44492fc24309bb9941db83cbeb32676b",
+      "duplicates_removed": 120690,
+      "file_size_bytes": 9457818,
+      "final_domains": 500329,
+      "fingerprint": "ee0b0cd95dddca80a4a4da133d1c3570ff6a03ccc87957d13e12685815d83f72",
       "invalid_rejected": {
         "public-suffix": 129
       },
       "profile": "nuclear",
-      "redundant_domains_removed": 3297,
+      "redundant_domains_removed": 3287,
       "sources": [
         {
-          "accepted": 277154,
+          "accepted": 276488,
           "allow_rules": 0,
-          "extracted": 277214,
+          "extracted": 276548,
           "id": "hagezi-proplus",
           "name": "HaGeZi Multi PRO++",
           "parse_skipped": 0
         },
         {
-          "accepted": 261784,
+          "accepted": 265089,
           "allow_rules": 0,
-          "extracted": 261853,
+          "extracted": 265158,
           "id": "hagezi-tif-medium",
           "name": "HaGeZi Threat Intelligence Feeds Medium",
           "parse_skipped": 0
         },
         {
-          "accepted": 9670,
+          "accepted": 9675,
           "allow_rules": 0,
-          "extracted": 9670,
+          "extracted": 9675,
           "id": "hagezi-fake",
           "name": "HaGeZi Fake",
           "parse_skipped": 0
         },
         {
-          "accepted": 73101,
+          "accepted": 73401,
           "allow_rules": 0,
-          "extracted": 73101,
+          "extracted": 73401,
           "id": "hagezi-popupads",
           "name": "HaGeZi Pop-Up Ads",
           "parse_skipped": 0
@@ -202,11 +202,11 @@
           "parse_skipped": 0
         }
       ],
-      "upstream_entries": 621990,
-      "valid_domains": 502732
+      "upstream_entries": 624934,
+      "valid_domains": 504115
     }
   },
-  "redundant_domains_removed": 9517,
-  "upstream_entries": 513115,
-  "valid_domains": 467714
+  "redundant_domains_removed": 9516,
+  "upstream_entries": 514328,
+  "valid_domains": 467675
 }
